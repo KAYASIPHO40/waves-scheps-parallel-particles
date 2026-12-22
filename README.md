@@ -62,3 +62,4 @@ Set the parallel blend to roughly a quarter and leave it there for the first wee
 Waves Scheps Parallel Particles is a product of Waves Audio Ltd., and Scheps is the name of the collaborating engineer. This page is an independent interview style write up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:32742cb843 -->
+
